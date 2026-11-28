@@ -10,6 +10,7 @@ const portfolioData = {
     location: "Available for Freelance BIM Projects & Remote Work",
     primaryEmail: "dnrdesigners@gmail.com",
     secondaryEmail: "dilupa1990@gmail.com",
+    whatsapp: "+94 76 881 6283",
     linkedin: "https://www.linkedin.com/in/dilupa-chathuranga-223b5ba8/",
     education: {
       degree: "National Certificate in Engineering Draughtsmanship (NCED)",
