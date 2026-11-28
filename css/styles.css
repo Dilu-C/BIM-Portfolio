@@ -2198,3 +2198,371 @@ body {
 [data-theme="light"] .modal-revit-sheet-box p {
   color: #334155 !important;
 }
+
+
+/* ==========================================================================
+   Commercial SaaS Marketing, Pricing & Admin Control Showcase
+   ========================================================================== */
+.saas-marketing-panel {
+  margin-top: 42px;
+  padding: 36px 32px;
+  border-radius: var(--radius-lg);
+  background: linear-gradient(160deg, rgba(15, 23, 42, 0.92), rgba(14, 20, 35, 0.85));
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  box-shadow: 0 18px 45px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="light"] .saas-marketing-panel {
+  background: linear-gradient(160deg, #ffffff, #f8fafc);
+  border-color: rgba(15, 23, 42, 0.12);
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+}
+
+.saas-marketing-header {
+  text-align: center;
+  max-width: 780px;
+  margin: 0 auto 30px;
+}
+
+.saas-trial-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.14);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  color: #38bdf8;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  margin-bottom: 14px;
+}
+
+[data-theme="light"] .saas-trial-pill {
+  background: rgba(2, 132, 199, 0.1);
+  color: #0284c7;
+  border-color: rgba(2, 132, 199, 0.28);
+}
+
+.saas-marketing-header h3 {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.25;
+  margin-bottom: 10px;
+  color: var(--text-primary);
+}
+
+.saas-marketing-header p {
+  color: var(--text-secondary);
+  font-size: 0.96rem;
+  margin-bottom: 18px;
+}
+
+.saas-sectors-row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+.saas-sector-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+
+[data-theme="light"] .saas-sector-chip {
+  background: #f1f5f9;
+  color: #334155;
+}
+
+.saas-pricing-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  align-items: stretch;
+}
+
+@media (max-width: 960px) {
+  .saas-pricing-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.saas-price-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 24px;
+  border-radius: 14px;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid var(--border-subtle);
+  transition: transform var(--transition-normal), border-color var(--transition-normal);
+}
+
+.saas-price-card:hover {
+  transform: translateY(-4px);
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+[data-theme="light"] .saas-price-card {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.1);
+}
+
+.saas-price-featured {
+  border: 2px solid #facc15;
+  background: linear-gradient(180deg, rgba(30, 41, 59, 0.9), rgba(15, 23, 42, 0.95));
+  box-shadow: 0 12px 30px rgba(250, 204, 21, 0.14);
+}
+
+[data-theme="light"] .saas-price-featured {
+  background: linear-gradient(180deg, #fffbeb, #ffffff);
+  border-color: #eab308;
+}
+
+.saas-best-badge {
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  background: #facc15;
+  color: #0f172a;
+  font-size: 0.7rem;
+  font-weight: 800;
+  padding: 4px 12px;
+  border-radius: 999px;
+  letter-spacing: 0.04em;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.saas-price-head h4 {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.saas-price-amount {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--text-primary);
+  margin-bottom: 14px;
+}
+
+.saas-price-amount span {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+.saas-price-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  font-size: 0.86rem;
+  color: var(--text-secondary);
+}
+
+.saas-price-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+}
+
+.saas-price-list li i {
+  color: var(--accent-emerald);
+  margin-top: 3px;
+  font-size: 0.8rem;
+}
+
+.saas-price-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.saas-btn {
+  width: 100%;
+  justify-content: center;
+  font-size: 0.85rem;
+  padding: 10px 14px;
+}
+
+.saas-btn-gold {
+  width: 100%;
+  justify-content: center;
+  background: linear-gradient(180deg, #fde047 0%, #eab308 100%);
+  color: #0f172a;
+  border: 1px solid #ca8a04;
+  font-weight: 800;
+  font-size: 0.88rem;
+  padding: 11px 16px;
+  box-shadow: 0 4px 14px rgba(234, 179, 8, 0.3);
+}
+
+.saas-btn-gold:hover {
+  background: linear-gradient(180deg, #fef08a 0%, #facc15 100%);
+  transform: translateY(-1px);
+}
+
+/* Modern SaaS Admin Control Showcase */
+.saas-admin-panel {
+  margin-top: 28px;
+  border-radius: var(--radius-lg);
+  background: rgba(11, 17, 32, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  overflow: hidden;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="light"] .saas-admin-panel {
+  background: #ffffff;
+  border-color: rgba(15, 23, 42, 0.12);
+  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
+}
+
+.saas-admin-link {
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #38bdf8;
+  text-decoration: none;
+  padding: 4px 10px;
+  border-radius: 6px;
+  background: rgba(56, 189, 248, 0.12);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  transition: all var(--transition-fast);
+}
+
+.saas-admin-link:hover {
+  background: rgba(56, 189, 248, 0.22);
+}
+
+.saas-admin-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 22px 24px;
+}
+
+@media (max-width: 768px) {
+  .saas-admin-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.saas-admin-card {
+  padding: 18px 20px;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+}
+
+[data-theme="light"] .saas-admin-card {
+  background: #f8fafc;
+}
+
+.saas-admin-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--text-primary);
+}
+
+.saas-admin-card-head i {
+  color: var(--accent-blue);
+  margin-right: 6px;
+}
+
+.saas-admin-desc {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.55;
+  margin-bottom: 14px;
+}
+
+.saas-mock-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.saas-mock-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: #cbd5e1;
+}
+
+[data-theme="light"] .saas-mock-pill {
+  background: #ffffff;
+  color: #1e293b;
+  border-color: #cbd5e1;
+}
+
+.saas-mock-accent {
+  border-color: rgba(16, 185, 129, 0.4);
+  color: #34d399;
+}
+
+[data-theme="light"] .saas-mock-accent {
+  color: #059669;
+}
+
+.saas-ops-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.saas-ops-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 9px 12px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.6);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.82rem;
+  color: var(--text-primary);
+}
+
+[data-theme="light"] .saas-ops-row {
+  background: #ffffff;
+}
+
+.saas-ops-row i {
+  margin-right: 7px;
+}
+
+.saas-ops-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: rgba(56, 189, 248, 0.14);
+  color: #38bdf8;
+}
