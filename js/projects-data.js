@@ -550,6 +550,13 @@ const portfolioData = {
       galleryBadge: "Live Production SaaS",
       gallery: [
         {
+          label: "Leave Dashboard",
+          icon: "fas fa-tachometer-alt",
+          src: "assets/images/app_leave_dashboard.jpg",
+          title: "SL Leave Tracker Dashboard",
+          caption: "<strong>Real-Time Leave Balance & Chronological Audit:</strong> Instant Casual, Sick & Duty leave balances with progress bars, filter tabs, As-of-Date checker, and running chronological totals."
+        },
+        {
           label: "Leave Calendar & Holidays",
           icon: "fas fa-calendar-alt",
           src: "assets/images/app_leave_calendar_picker.png",
@@ -557,18 +564,18 @@ const portfolioData = {
           caption: "<strong>Smart Calendar & Sri Lankan Holiday Engine:</strong> Built-in 2026–2030 Public, Poya, Bank & Mercantile holiday highlights with Single/Multiple date selection, Full/Half Day logging, and automatic weekend/holiday exclusion."
         },
         {
+          label: "Profile & Grade Setup",
+          icon: "fas fa-user-check",
+          src: "assets/images/app_leave_profile.png",
+          title: "Teacher Profile & Grade Setup",
+          caption: "<strong>Personalized Sector Profile:</strong> Custom profile photo, school/workplace details, SLTS grade selector, and staff reference number."
+        },
+        {
           label: "5-Sector Rule Setup",
           icon: "fas fa-sliders-h",
           src: "assets/images/app_leave_sector_setup.png",
           title: "5-Sector Leave Rules Engine",
           caption: "<strong>5-Sector Compliance Rules:</strong> Pre-configured legal limits for Teachers (SLTS Casual 21 / Sick 20 / Max 6-day stretch), Govt Sector (Establishments Code Ch. XII), Banking, Private Sector (customizable), and Students."
-        },
-        {
-          label: "Dual-App Sync Suite",
-          icon: "fas fa-sync-alt",
-          src: "assets/images/app_suite_overview.jpg",
-          title: "Dilu Smart Apps Live Suite",
-          caption: "<strong>Live Cross-App Sync & Cloud Backup:</strong> Offline-first PWA & Capacitor Android architecture backed by Supabase Cloud Sync, hardware-locked 14-day free trial, and automated PayHere commercial licensing."
         }
       ],
       description: "A commercial offline-first mobile and web application engineered for Sri Lankan professionals across 5 sectors (Teachers, Govt Officers, Banking, Private Sector, and Students). Automates statutory leave balance tracking, consecutive-day rule alerts, chronological As-of-Date audits, and cross-app cloud synchronization.",
