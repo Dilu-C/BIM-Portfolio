@@ -14,8 +14,13 @@ window.switchModalGallery = function(src, caption, btn) {
   }
 };
 
+function findProjectOrApp(id) {
+  const all = [...(portfolioData.projects || []), ...(portfolioData.mobileApps || [])];
+  return all.find(p => p.id === id);
+}
+
 window.switchModalGalleryIndex = function(projectId, index, btn) {
-  const proj = portfolioData.projects.find(p => p.id === projectId);
+  const proj = findProjectOrApp(projectId);
   if (!proj || !proj.gallery || !proj.gallery[index]) return;
   const item = proj.gallery[index];
   const img = document.getElementById('modal-active-gallery-img');
@@ -35,6 +40,7 @@ document.addEventListener('DOMContentLoaded', () => {
   renderMetrics();
   renderTools();
   renderProjects();
+  renderMobileApps();
   renderSkills();
   setupEventListeners();
   setupThemeToggle();
@@ -175,6 +181,51 @@ function renderProjects(filter = 'all') {
           ${proj.pdfDoc ? `
           <a href="${proj.pdfDoc}" target="_blank" class="btn-card-action" style="flex: 1; text-align: center; text-decoration: none; background: rgba(56, 189, 248, 0.15); border-color: rgba(56, 189, 248, 0.4); color: #38bdf8; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">
             <i class="fas fa-file-pdf"></i> View PDF
+          </a>
+          ` : ''}
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+// Render Commercial Mobile Apps
+function renderMobileApps() {
+  const container = document.getElementById('mobile-apps-grid');
+  if (!container || !portfolioData.mobileApps) return;
+
+  container.innerHTML = portfolioData.mobileApps.map(app => `
+    <div class="project-card">
+      ${app.image ? `
+        <div class="project-video-preview" style="position: relative; overflow: hidden; border-radius: 8px 8px 0 0; background: #0b1120; border-bottom: 1px solid rgba(255,255,255,0.08);">
+          <img src="${app.image}" alt="${app.title}" style="width: 100%; height: 210px; object-fit: cover; object-position: top center; display: block;" />
+          <span style="position: absolute; top: 10px; right: 10px; background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(4px); color: #34d399; font-size: 0.68rem; font-weight: 700; padding: 3px 8px; border-radius: 4px; border: 1px solid rgba(52, 211, 153, 0.4); letter-spacing: 0.05em;">
+            <i class="fas fa-mobile-alt" style="font-size: 0.6rem; margin-right: 4px; color: #34d399;"></i> LIVE SAAS APP
+          </span>
+        </div>
+      ` : ''}
+      <div class="project-content">
+        <div>
+          <span class="badge badge-cyan" style="margin-bottom: 10px;">${app.badge}</span>
+          <h3>${app.title}</h3>
+          <div class="project-subtitle">${app.subtitle}</div>
+          <p class="project-desc">${app.description}</p>
+          <ul class="project-highlights">
+            ${app.highlights.map(h => `
+              <li><i class="fas fa-check-circle"></i> <span>${h}</span></li>
+            `).join('')}
+          </ul>
+        </div>
+        <div class="tag-list" style="margin-top: 14px; margin-bottom: 16px;">
+          ${app.toolsUsed.map(t => `<span class="tag">${t}</span>`).join('')}
+        </div>
+        <div style="display: flex; gap: 8px; margin-top: 10px;">
+          <button class="btn-card-action" onclick="openProjectModal('${app.id}')" style="flex: 1;">
+            <i class="fas fa-images"></i> App Screens &amp; Specs
+          </button>
+          ${app.liveUrl ? `
+          <a href="${app.liveUrl}" target="_blank" class="btn-card-action" style="flex: 1; text-align: center; text-decoration: none; background: rgba(16, 185, 129, 0.15); border-color: rgba(16, 185, 129, 0.45); color: #34d399; display: inline-flex; align-items: center; justify-content: center; gap: 6px;">
+            <i class="fas fa-external-link-alt"></i> Live App
           </a>
           ` : ''}
         </div>
@@ -336,14 +387,14 @@ function openToolModal(toolId) {
 }
 
 function openProjectModal(projectId) {
-  const proj = portfolioData.projects.find(p => p.id === projectId);
+  const proj = findProjectOrApp(projectId);
   if (!proj) return;
 
   const modal = document.getElementById('detail-modal');
   const content = document.getElementById('modal-body');
 
   content.innerHTML = `
-    <span class="badge badge-gold modal-badge">${proj.badge}</span>
+    <span class="badge ${proj.category === 'mobile-app' ? 'badge-cyan' : 'badge-gold'} modal-badge">${proj.badge}</span>
     <h2 class="modal-title">${proj.title}</h2>
     <div class="modal-subtitle">${proj.subtitle}</div>
 
@@ -351,9 +402,9 @@ function openProjectModal(projectId) {
     <div class="modal-section" style="margin-top: 16px; margin-bottom: 16px; background: #0b1120; border: 1px solid rgba(255,255,255,0.12); border-radius: 8px; padding: 16px; text-align: center;">
       <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 12px; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,0.06);">
         <span style="font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.08em; color: #34d399; font-family: monospace; font-weight: 700;">
-          <i class="fas fa-drafting-compass" style="margin-right: 6px;"></i> Parametric Family Architecture & Type Properties
+          <i class="${proj.category === 'mobile-app' ? 'fas fa-mobile-alt' : 'fas fa-drafting-compass'}" style="margin-right: 6px;"></i> ${proj.galleryTitle || 'Parametric Family Architecture & Type Properties'}
         </span>
-        <span class="badge badge-emerald" style="font-size: 0.72rem;"><i class="fas fa-check-circle"></i> 100% Handcrafted Revit BIM</span>
+        <span class="badge badge-emerald" style="font-size: 0.72rem;"><i class="fas fa-check-circle"></i> ${proj.galleryBadge || '100% Handcrafted Revit BIM'}</span>
       </div>
 
       <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; justify-content: center;">
@@ -434,6 +485,17 @@ function openProjectModal(projectId) {
       </div>
       <a href="${proj.pdfDoc}" target="_blank" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 24px; font-weight: 700; text-decoration: none; box-shadow: 0 4px 15px rgba(56, 189, 248, 0.35);">
         <i class="fas fa-external-link-alt"></i> Open Full Vector PDF Drawing Set
+      </a>
+    </div>
+    ` : ''}
+
+    ${proj.liveUrl ? `
+    <div class="modal-section" style="margin: 18px 0; background: rgba(16, 185, 129, 0.08); border: 1px solid rgba(16, 185, 129, 0.35); border-radius: 8px; padding: 16px; text-align: center;">
+      <div style="font-size: 0.88rem; color: #f1f5f9; margin-bottom: 10px; font-weight: 600;">
+        <i class="fas fa-rocket" style="color: #34d399; margin-right: 6px;"></i> Live Commercial Deployment &amp; 14-Day Free Trial
+      </div>
+      <a href="${proj.liveUrl}" target="_blank" class="btn btn-primary" style="display: inline-flex; align-items: center; gap: 8px; padding: 10px 24px; font-weight: 700; text-decoration: none; box-shadow: 0 4px 15px rgba(16, 185, 129, 0.35);">
+        <i class="fas fa-external-link-alt"></i> Launch Live App Suite
       </a>
     </div>
     ` : ''}
