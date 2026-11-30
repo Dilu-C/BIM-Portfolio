@@ -543,39 +543,39 @@ const portfolioData = {
       title: "SL Leave & Attendance Tracker",
       badge: "Commercial SaaS • V2.0",
       subtitle: "Multi-Sector Leave Compliance, Holiday Engine & Cloud Sync PWA / Android App",
-      image: "assets/images/app_leave_calendar_picker.png",
+      image: "assets/images/app_leave_dark_dashboard.jpg",
       isAi: false,
       liveUrl: "https://dilu-smart-apps.pages.dev/",
-      galleryTitle: "Live Commercial App Interface & Multi-Sector Engine",
+      galleryTitle: "Live Mobile App Screens & Multi-Sector Engine",
       galleryBadge: "Live Production SaaS",
       gallery: [
         {
           label: "Leave Dashboard",
           icon: "fas fa-tachometer-alt",
-          src: "assets/images/app_leave_dashboard.jpg",
-          title: "SL Leave Tracker Dashboard",
+          src: "assets/images/app_leave_dark_dashboard.jpg",
+          title: "SL Leave Tracker Dark Dashboard",
           caption: "<strong>Real-Time Leave Balance & Chronological Audit:</strong> Instant Casual, Sick & Duty leave balances with progress bars, filter tabs, As-of-Date checker, and running chronological totals."
         },
         {
-          label: "Leave Calendar & Holidays",
+          label: "Holiday Calendar",
           icon: "fas fa-calendar-alt",
-          src: "assets/images/app_leave_calendar_picker.png",
+          src: "assets/images/app_leave_dark_calendar.jpg",
           title: "SL Leave Tracker Calendar Picker",
           caption: "<strong>Smart Calendar & Sri Lankan Holiday Engine:</strong> Built-in 2026–2030 Public, Poya, Bank & Mercantile holiday highlights with Single/Multiple date selection, Full/Half Day logging, and automatic weekend/holiday exclusion."
         },
         {
-          label: "Profile & Grade Setup",
-          icon: "fas fa-user-check",
-          src: "assets/images/app_leave_profile.png",
-          title: "Teacher Profile & Grade Setup",
-          caption: "<strong>Personalized Sector Profile:</strong> Custom profile photo, school/workplace details, SLTS grade selector, and staff reference number."
+          label: "Leave Rules Engine",
+          icon: "fas fa-balance-scale",
+          src: "assets/images/app_leave_dark_rules.jpg",
+          title: "Official SL Teacher Leave Rules",
+          caption: "<strong>5-Sector Compliance Rules:</strong> Pre-configured legal limits for Teachers (SLTS Casual 21 / Sick 20 / Max 6-day stretch), Govt Sector (Establishments Code Ch. XII), Banking, Private Sector (customizable), and Students."
         },
         {
-          label: "5-Sector Rule Setup",
-          icon: "fas fa-sliders-h",
-          src: "assets/images/app_leave_sector_setup.png",
-          title: "5-Sector Leave Rules Engine",
-          caption: "<strong>5-Sector Compliance Rules:</strong> Pre-configured legal limits for Teachers (SLTS Casual 21 / Sick 20 / Max 6-day stretch), Govt Sector (Establishments Code Ch. XII), Banking, Private Sector (customizable), and Students."
+          label: "V2.0 Guide & Sync",
+          icon: "fas fa-mobile-alt",
+          src: "assets/images/app_leave_dark_guide.jpg",
+          title: "SL Leave Tracker V2.0 Guide",
+          caption: "<strong>Offline-First PWA & Cloud Sync:</strong> Works without internet and syncs seamlessly across up to 2 devices via Supabase Cloud Sync with Excel/CSV export and backup."
         }
       ],
       description: "A commercial offline-first mobile and web application engineered for Sri Lankan professionals across 5 sectors (Teachers, Govt Officers, Banking, Private Sector, and Students). Automates statutory leave balance tracking, consecutive-day rule alerts, chronological As-of-Date audits, and cross-app cloud synchronization.",
@@ -594,18 +594,39 @@ const portfolioData = {
       title: "Daily Attendance & Transport Tracker",
       badge: "Commercial SaaS • V2.0",
       subtitle: "Commute Cost Analytics, Extra Trips & Official A4 PDF Reimbursement Engine",
-      image: "assets/images/app_transport_payment_summary.png",
+      image: "assets/images/app_transport_dark_calendar.jpg",
       isAi: false,
       liveUrl: "https://dilu-smart-apps.pages.dev/",
-      galleryTitle: "Transport Analytics, Billing & Official PDF Claim Engine",
+      galleryTitle: "Mobile Commute Analytics, Billing & Official PDF Claim",
       galleryBadge: "Live Production SaaS",
       gallery: [
         {
-          label: "Payment Summary & Excel",
+          label: "Attendance Calendar",
+          icon: "fas fa-calendar-check",
+          src: "assets/images/app_transport_dark_calendar.jpg",
+          title: "Daily Attendance & Transport Calendar",
+          caption: "<strong>One-Tap Attendance & Expense Insights:</strong> Color-coded School/Work Days, Tuk/Transport ticks, auto-synced Leave ('L') badges, monthly cost breakdown, and 1-tap Official A4 PDF generation."
+        },
+        {
+          label: "Day & Extra Trip Log",
+          icon: "fas fa-route",
+          src: "assets/images/app_transport_dark_daymodal.jpg",
+          title: "Quick Day Toggle & Extra Trip Logger",
+          caption: "<strong>Daily Ticks & Extra Trip Fares:</strong> Toggle attendance and transport usage in one tap or log optional extra trips (destination, distance, fare) directly into the monthly claim."
+        },
+        {
+          label: "Payment Summary",
           icon: "fas fa-wallet",
-          src: "assets/images/app_transport_payment_summary.png",
-          title: "Annual Payment Summary & Excel Export",
-          caption: "<strong>Monthly & Annual Payment Ledger:</strong> Tracks monthly fixed or daily fares, payment dates, cash/transfer history, and exports clean annual Excel reports in one tap."
+          src: "assets/images/app_transport_dark_payments.jpg",
+          title: "2026 Payment Summary & Excel Export",
+          caption: "<strong>Monthly & Annual Payment Ledger:</strong> Tracks monthly fixed or daily fares, payment dates, paid/unpaid status, and exports clean annual Excel reports."
+        },
+        {
+          label: "V2.0 App Guide",
+          icon: "fas fa-info-circle",
+          src: "assets/images/app_transport_dark_guide.jpg",
+          title: "Attendance & Transport V2.0 Guide",
+          caption: "<strong>100% Private & Offline-First:</strong> Auto-marks working days (skipping weekends, holidays & synced leaves) with instant cloud backup and PayHere Pro Bundle licensing."
         },
         {
           label: "Official A4 PDF Claim",
@@ -613,20 +634,6 @@ const portfolioData = {
           src: "assets/images/app_reimbursement_pdf_report.png",
           title: "Official A4 Transport Reimbursement Report",
           caption: "<strong>Official A4 PDF Reimbursement Statement:</strong> Generates print-ready monthly expense claims combining base transport, itemized extra trips, attendance dates, and dual signature blocks."
-        },
-        {
-          label: "Transport & Sector Setup",
-          icon: "fas fa-bus",
-          src: "assets/images/app_transport_sector_setup.jpg",
-          title: "Transport Mode & Billing Setup",
-          caption: "<strong>Multi-Mode Commute Tracking:</strong> Supports Tuk-Tuk, Bus, School Van, Office Staff Van, Car, Motorbike, and Train with Monthly or Daily billing cycles synced with SL Leave Tracker."
-        },
-        {
-          label: "Dual-App Sync Suite",
-          icon: "fas fa-sync-alt",
-          src: "assets/images/app_suite_overview.jpg",
-          title: "Dilu Smart Apps Live Suite",
-          caption: "<strong>Pro Bundle Auto-Sync:</strong> Leave days logged in SL Leave Tracker automatically reflect in Attendance & Transport with 'L' badges and instant attendance calculation."
         }
       ],
       description: "A commercial attendance and daily commute expense tracking mobile app designed to reveal hidden monthly transport costs and automate official reimbursement claims. Features one-tap calendar attendance ticking, extra-trip fare logging, annual payment ledgers, and live auto-sync with SL Leave Tracker.",

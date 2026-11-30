@@ -197,8 +197,8 @@ function renderMobileApps() {
   container.innerHTML = portfolioData.mobileApps.map(app => `
     <div class="project-card">
       ${app.image ? `
-        <div class="project-video-preview" style="position: relative; overflow: hidden; border-radius: 8px 8px 0 0; background: #0b1120; border-bottom: 1px solid rgba(255,255,255,0.08);">
-          <img src="${app.image}" alt="${app.title}" style="width: 100%; height: 210px; object-fit: cover; object-position: top center; display: block;" />
+        <div class="project-video-preview" style="position: relative; overflow: hidden; border-radius: 8px 8px 0 0; background: radial-gradient(circle at center, #131c31 0%, #090d16 100%); border-bottom: 1px solid rgba(255,255,255,0.08); padding: 14px 14px 0 14px; display: flex; justify-content: center;">
+          <img src="${app.image}" alt="${app.title}" style="height: 250px; width: auto; max-width: 100%; object-fit: contain; border-radius: 14px 14px 0 0; box-shadow: 0 -2px 18px rgba(0,0,0,0.6); border: 1px solid rgba(255,255,255,0.12); border-bottom: none; display: block;" />
           <span style="position: absolute; top: 10px; right: 10px; background: rgba(15, 23, 42, 0.88); backdrop-filter: blur(4px); color: #34d399; font-size: 0.68rem; font-weight: 700; padding: 3px 8px; border-radius: 4px; border: 1px solid rgba(52, 211, 153, 0.4); letter-spacing: 0.05em;">
             <i class="fas fa-mobile-alt" style="font-size: 0.6rem; margin-right: 4px; color: #34d399;"></i> LIVE SAAS APP
           </span>
@@ -416,7 +416,7 @@ function openProjectModal(projectId) {
       </div>
 
       <div style="background: #111827; border: 1px solid rgba(255,255,255,0.08); border-radius: 8px; padding: 8px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.5);">
-        <img id="modal-active-gallery-img" src="${proj.gallery[0].src}" alt="${proj.gallery[0].title}" style="width: 100%; height: auto; border-radius: 4px; display: block;" />
+        <img id="modal-active-gallery-img" src="${proj.gallery[0].src}" alt="${proj.gallery[0].title}" style="${proj.category === 'mobile-app' ? 'max-height: 540px; width: auto; max-width: 100%; margin: 0 auto; border-radius: 14px;' : 'width: 100%; height: auto; border-radius: 4px;'} display: block;" />
       </div>
 
       <div id="modal-active-gallery-caption" style="margin-top: 12px; font-size: 0.86rem; color: #cbd5e1; text-align: left; background: rgba(15, 23, 42, 0.7); border: 1px solid rgba(255,255,255,0.08); border-radius: 6px; padding: 12px 16px; line-height: 1.6;">
