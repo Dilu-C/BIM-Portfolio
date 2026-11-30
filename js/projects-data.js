@@ -576,16 +576,31 @@ const portfolioData = {
           src: "assets/images/app_leave_dark_guide.jpg",
           title: "SL Leave Tracker V2.0 Guide",
           caption: "<strong>Offline-First PWA & Cloud Sync:</strong> Works without internet and syncs seamlessly across up to 2 devices via Supabase Cloud Sync with Excel/CSV export and backup."
+        },
+        {
+          label: "Sinhala UI (සිංහල)",
+          icon: "fas fa-language",
+          src: "assets/images/app_leave_dark_sinhala_dashboard.jpg",
+          title: "SL Leave Tracker — Sinhala Mode",
+          caption: "<strong>Full Bilingual UI (English &amp; සිංහල):</strong> Instant 1-tap language switching translating dashboards, leave categories, rules, and filters into natural Sinhala."
+        },
+        {
+          label: "Sinhala Calendar",
+          icon: "fas fa-calendar-day",
+          src: "assets/images/app_leave_dark_sinhala_calendar.jpg",
+          title: "SL Leave Tracker — Sinhala Calendar",
+          caption: "<strong>Localized Sinhala Calendar &amp; Logging:</strong> Complete Sinhala calendar grid, weekdays, weekend/holiday legends, and leave duration controls."
         }
       ],
-      description: "A commercial offline-first mobile and web application engineered for Sri Lankan professionals across 5 sectors (Teachers, Govt Officers, Banking, Private Sector, and Students). Automates statutory leave balance tracking, consecutive-day rule alerts, chronological As-of-Date audits, and cross-app cloud synchronization.",
+      description: "A commercial bilingual (English & Sinhala) offline-first mobile and web application engineered for Sri Lankan professionals across 5 sectors (Teachers, Govt Officers, Banking, Private Sector, and Students). Automates statutory leave balance tracking, consecutive-day rule alerts, chronological As-of-Date audits, and cross-app cloud synchronization.",
       highlights: [
+        "Bilingual UI (English & සිංහල): Instant 1-tap switching across all dashboards, calendars, rules, and leave logs",
         "5-Sector Compliance Engine: Enforces SLTS & Establishments Code Ch. XII rules (Casual/Sick/Duty limits, MC alerts >2 days, max 6-day stretch)",
         "Built-in 2026–2030 Holiday Calendar: Automatic Public, Poya, Bank & Mercantile holiday detection with Single & Multi-date logging",
         "Offline-First PWA + Android (Capacitor): Works without internet and syncs seamlessly via Supabase Cloud Sync across up to 2 devices",
         "Commercial SaaS Backend: Hardware anti-abuse 14-day trial lock, PayHere payment webhook auto-key generation, and Excel/CSV export"
       ],
-      toolsUsed: ["PWA & Capacitor", "JavaScript (ES6)", "Supabase Edge Functions", "PayHere API", "Offline-First Sync"],
+      toolsUsed: ["PWA & Capacitor", "Bilingual EN/SI", "Supabase Edge Functions", "PayHere API", "Offline-First Sync"],
       icon: "fas fa-calendar-check"
     },
     {
@@ -634,16 +649,31 @@ const portfolioData = {
           src: "assets/images/app_reimbursement_pdf_report.png?v=7.1",
           title: "Official A4 Transport Reimbursement Report",
           caption: "<strong>Official A4 PDF Reimbursement Statement:</strong> Generates print-ready monthly expense claims combining base transport, itemized extra trips, attendance dates, and dual signature blocks."
+        },
+        {
+          label: "Sinhala UI (සිංහල)",
+          icon: "fas fa-language",
+          src: "assets/images/app_transport_dark_sinhala_dashboard.jpg",
+          title: "Attendance & Transport — Sinhala Mode",
+          caption: "<strong>Full Bilingual UI (English &amp; සිංහල):</strong> Instant 1-tap switching across attendance counters, transport modes, and monthly payment summaries."
+        },
+        {
+          label: "Sinhala Calendar",
+          icon: "fas fa-calendar-day",
+          src: "assets/images/app_transport_dark_sinhala_calendar.jpg",
+          title: "Attendance & Transport — Sinhala Calendar",
+          caption: "<strong>Localized Sinhala Commute Calendar:</strong> Color-coded attendance, transport, and synced leave badges with monthly expense analytics in Sinhala."
         }
       ],
-      description: "A commercial attendance and daily commute expense tracking mobile app designed to reveal hidden monthly transport costs and automate official reimbursement claims. Features one-tap calendar attendance ticking, extra-trip fare logging, annual payment ledgers, and live auto-sync with SL Leave Tracker.",
+      description: "A commercial bilingual (English & Sinhala) attendance and daily commute expense tracking mobile app designed to reveal hidden monthly transport costs and automate official reimbursement claims. Features one-tap calendar attendance ticking, extra-trip fare logging, annual payment ledgers, and live auto-sync with SL Leave Tracker.",
       highlights: [
+        "Bilingual UI (English & සිංහල): Seamless 1-tap switching between English and Sinhala across the entire app",
         "One-Tap Attendance & Transport Grid: Independent Attendance (Red) & Transport Paid (Green) ticks, Payment Date ('Rs') & Extra Trip ('T') badges",
         "Official A4 PDF Reimbursement Report: Auto-generates itemized monthly expense statements with base fare, extra trips, and signature blocks",
         "Pro Bundle Auto-Sync: Automatically synchronizes approved leaves from SL Leave Tracker to eliminate double data entry",
         "Multi-Mode & Commercial Licensing: Supports 8 transport modes, Monthly/Daily billing, Excel export, Supabase Cloud Sync & PayHere checkout"
       ],
-      toolsUsed: ["PWA & Capacitor", "A4 PDF Generator", "Supabase Cloud Sync", "PayHere Checkout", "Excel/CSV Export"],
+      toolsUsed: ["PWA & Capacitor", "Bilingual EN/SI", "A4 PDF Generator", "Supabase Cloud Sync", "PayHere Checkout"],
       icon: "fas fa-route"
     }
   ],
