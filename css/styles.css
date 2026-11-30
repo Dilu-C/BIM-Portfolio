@@ -543,12 +543,18 @@ body {
 }
 
 .hero-title {
-  font-size: clamp(2.05rem, 2.75vw, 2.45rem);
+  font-size: clamp(1.75rem, 2.25vw, 2.1rem);
   font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -1.2px;
+  line-height: 1.18;
+  letter-spacing: -1px;
   margin-bottom: 14px;
   color: #ffffff;
+}
+
+@media (min-width: 993px) {
+  .hero-line-nowrap {
+    white-space: nowrap;
+  }
 }
 
 .hero-title span.text-highlight {
