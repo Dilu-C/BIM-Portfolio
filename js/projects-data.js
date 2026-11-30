@@ -631,7 +631,7 @@ const portfolioData = {
         {
           label: "Official A4 PDF Claim",
           icon: "fas fa-file-pdf",
-          src: "assets/images/app_reimbursement_pdf_report.png",
+          src: "assets/images/app_reimbursement_pdf_report.png?v=7.1",
           title: "Official A4 Transport Reimbursement Report",
           caption: "<strong>Official A4 PDF Reimbursement Statement:</strong> Generates print-ready monthly expense claims combining base transport, itemized extra trips, attendance dates, and dual signature blocks."
         }
