@@ -545,7 +545,7 @@ const portfolioData = {
       subtitle: "Multi-Sector Leave Compliance, Holiday Engine & Cloud Sync PWA / Android App",
       image: "assets/images/app_leave_dark_dashboard.jpg",
       isAi: false,
-      liveUrl: "https://dilu-smart-apps.pages.dev/",
+      liveUrl: "https://apps.dnrdesigners.com/",
       galleryTitle: "Live Mobile App Screens & Multi-Sector Engine",
       galleryBadge: "Live Production SaaS",
       gallery: [
@@ -611,7 +611,7 @@ const portfolioData = {
       subtitle: "Commute Cost Analytics, Extra Trips & Official A4 PDF Reimbursement Engine",
       image: "assets/images/app_transport_dark_calendar.jpg",
       isAi: false,
-      liveUrl: "https://dilu-smart-apps.pages.dev/",
+      liveUrl: "https://apps.dnrdesigners.com/",
       galleryTitle: "Mobile Commute Analytics, Billing & Official PDF Claim",
       galleryBadge: "Live Production SaaS",
       gallery: [
