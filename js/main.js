@@ -583,9 +583,16 @@ function setupMobileMenu() {
   }
 }
 
-// PDF Export Placeholder
+// Portfolio PDF Download
 window.downloadPortfolioPDF = function() {
-  window.print();
+  const pdfUrl = 'assets/docs/Dilupa_Chathuranga_BIM_Portfolio.pdf';
+  const link = document.createElement('a');
+  link.href = pdfUrl;
+  link.download = 'Dilupa_Chathuranga_BIM_Portfolio.pdf';
+  link.target = '_blank';
+  document.body.appendChild(link);
+  link.click();
+  document.body.removeChild(link);
 };
 
 window.openToolModal = openToolModal;
